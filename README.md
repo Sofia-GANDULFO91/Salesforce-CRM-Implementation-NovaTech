@@ -1,35 +1,102 @@
 
+
 # Salesforce CRM Implementation – NovaTech Solutions
 
 ## Project Overview
 
-This is a practical Salesforce CRM implementation project for a fictional technology company called NovaTech Solutions.
+NovaTech Solutions is a hands-on Salesforce CRM implementation project for a fictional technology company.
 
-The goal is to improve customer management, sales tracking, and business processes using Salesforce.
+The project focuses on configuring Salesforce to improve customer relationship management, sales processes, customer service operations, and business automation.
+
+It demonstrates practical Salesforce Administration skills through configuration, data modeling, automation, testing, and technical documentation.
 
 ## Business Requirements
 
 - Manage customer accounts and contacts.
-- Track sales opportunities.
-- Organize sales activities and tasks.
-- Automate business processes.
-- Generate reports and dashboards.
+- Track sales opportunities and commercial activities.
+- Manage customer service cases.
+- Classify customers using custom fields.
+- Automate follow-up activities.
+- Improve business process efficiency.
+- Build reports and dashboards.
+
+## Implemented Features
+
+### 1. Sales Cloud – CRM Configuration
+
+- Created and configured Accounts.
+- Created Contacts and linked them to Accounts.
+- Created Opportunities associated with customer Accounts.
+- Configured customer information and relationships.
+
+### 2. Service Cloud – Case Management
+
+- Created and managed customer service Cases.
+- Linked Cases to Accounts and Contacts.
+- Verified record relationships.
+
+### 3. Salesforce Customization
+
+- Created a custom Picklist field: `Segmento_de_cliente`.
+- Configured the following values:
+  - Small Business
+  - Medium Business
+  - Large Business
+- Configured Field-Level Security.
+- Added the custom field to the Account page layout.
+- Tested field functionality.
+
+### 4. Process Automation – Flow Builder
+
+Created an active Record-Triggered Flow:
+
+**Flow Name:** Create Automatic Task When a Case Is Created
+
+**Trigger:** When a Case record is created.
+
+**Automation:**
+- Automatically creates a follow-up Task.
+- Sets the Task Subject to "Seguimiento de nuevo caso".
+- Sets Status to Not Started.
+- Sets Priority to Normal.
+- Links the Task to the Case that triggered the Flow.
+
+**Testing:** Successfully tested the automation by creating a new Case and verifying that Salesforce generated the related follow-up Task.
 
 ## Salesforce Skills
 
 - Salesforce Administration
+- Sales Cloud
+- Service Cloud
 - Data Modeling
-- Objects and Fields
-- User Management and Security
-- Flow Builder
-- Reports and Dashboards
-- Testing and Documentation
+- Standard and Custom Objects
+- Custom Fields and Picklists
+- Field-Level Security
+- Page Layout Configuration
+- Record-Triggered Flows
+- Create Records Automation
+- CRM Data Relationships
+- Functional Testing and Documentation
+
+## Planned Enhancements
+
+The project will continue expanding with:
+
+- Advanced Flow Builder automation.
+- Reports and Dashboards.
+- User Management and Security.
+- Salesforce Data Cloud / Data 360.
+- Agentforce configuration and use cases.
+- Additional testing and technical documentation.
 
 ## Project Status
 
-In Progress 🚧
+**In Progress**
+
+Core CRM configuration and the first automated business process have been implemented and tested successfully.
 
 ## Author
 
-Salesforce Administrator – Learning Portfolio
+Salesforce CRM & Administration Learning Portfolio
+
 
