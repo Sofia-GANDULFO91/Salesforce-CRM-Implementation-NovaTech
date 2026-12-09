@@ -62,6 +62,27 @@ Created an active Record-Triggered Flow:
 - Links the Task to the Case that triggered the Flow.
 - Automatically assigns the Task to the Case Owner using the Case Owner ID.
 - Successfully tested automatic Task creation and assignment to the Case Owner.
+- 
+### 5. Reports & Dashboards
+
+Created two Salesforce Reports:
+
+**1. NovaTech - Opportunity Pipeline**
+- Displays opportunities by sales stage.
+- Includes Account Name, Opportunity Name, Stage, Amount and Close Date.
+- Includes a chart grouped by Stage.
+
+**2. NovaTech - Case Management**
+- Displays customer support cases by status.
+- Includes Case Number, Subject, Account Name, Contact Name, Status, Priority and Case Origin.
+- Includes a chart grouped by Status.
+
+**Dashboard:** NovaTech - CRM Performance Dashboard
+
+- Combines both reports into a single visual dashboard.
+- Provides an overview of sales opportunities and customer support cases.
+- Successfully created and saved in Salesforce.
+
 
 
 **Testing:** Successfully tested the automation by creating a new Case and verifying that Salesforce generated the related follow-up Task.
