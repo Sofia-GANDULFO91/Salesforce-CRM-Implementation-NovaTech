@@ -83,9 +83,32 @@ Created two Salesforce Reports:
 - Provides an overview of sales opportunities and customer support cases.
 - Successfully created and saved in Salesforce.
 
-
-
 **Testing:** Successfully tested the automation by creating a new Case and verifying that Salesforce generated the related follow-up Task.
+
+### 6. User Management & Security
+
+Configured user access and permissions in Salesforce.
+
+**Created User: Martin Lopez**
+- User License: Salesforce
+- Profile: Standard User
+- Role: Sales Representative
+- Status: Active
+
+**Role Hierarchy**
+- Created the Sales Representative role under CEO.
+- Assigned the role to Martin Lopez.
+
+**Permission Set Assignment**
+- Assigned Salesforce Console User to Martin Lopez.
+- Verified the successful assignment.
+
+**Security Concepts Practiced**
+- User Management
+- Profiles and Roles
+- Role Hierarchy
+- Permission Sets
+- User Access Configuration
 
 ## Salesforce Skills
 
