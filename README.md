@@ -146,6 +146,29 @@ Configured field-level access for the custom Account field `Segmento_de_cliente`
 - Read Only: Disabled.
 - Users with the Standard User profile can view and edit the field, subject to record-level access.
 
+- ### Custom Permission Set
+
+Created a custom Permission Set: `NovaTech Sales Access`.
+
+**Object Permissions:**
+
+| Object | Read | Create | Edit | Delete |
+|---|---|---|---|---|
+| Accounts | Yes | Yes | Yes | No |
+| Opportunities | Yes | Yes | Yes | No |
+| Cases | Yes | Yes | Yes | No |
+
+- View All: Disabled.
+- Modify All: Disabled.
+- Assigned the Permission Set to Martin Lopez.
+- Successfully verified the assignment.
+
+**Key Concepts Practiced:**
+- Custom Permission Sets
+- Object-Level Security
+- User Access Management
+- Least Privilege Principle
+
 **Key Concepts Practiced:**
 - Field-Level Security (FLS)
 - Profile-Based Field Permissions
