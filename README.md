@@ -109,6 +109,32 @@ Configured user access and permissions in Salesforce.
 - Role Hierarchy
 - Permission Sets
 - User Access Configuration
+  
+- ### 7. Security & Access Management
+
+Configured Salesforce Organization-Wide Defaults (OWD) to strengthen record-level security.
+
+**Organization-Wide Defaults:**
+
+| Object | Default Internal Access | Default External Access |
+|---|---|---|
+| Accounts | Private | Private |
+| Contacts | Controlled by Parent | Controlled by Parent |
+| Opportunities | Private | Private |
+| Cases | Private | Private |
+
+**Security Configuration:**
+- Updated Accounts internal access from Public Read/Write to Private.
+- Reviewed record-level access for Accounts, Contacts, Opportunities and Cases.
+- Verified the OWD configuration after saving.
+- Reviewed the role hierarchy and its impact on record access.
+
+**Key Concepts Practiced:**
+- Organization-Wide Defaults (OWD)
+- Record-Level Security
+- Private Sharing Model
+- Controlled by Parent
+- Role Hierarchy and Record Access
 
 ## Salesforce Skills
 
