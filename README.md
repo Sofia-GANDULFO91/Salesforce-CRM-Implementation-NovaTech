@@ -60,6 +60,9 @@ Created an active Record-Triggered Flow:
 - Sets Status to Not Started.
 - Sets Priority to Normal.
 - Links the Task to the Case that triggered the Flow.
+- Automatically assigns the Task to the Case Owner using the Case Owner ID.
+- Successfully tested automatic Task creation and assignment to the Case Owner.
+
 
 **Testing:** Successfully tested the automation by creating a new Case and verifying that Salesforce generated the related follow-up Task.
 
