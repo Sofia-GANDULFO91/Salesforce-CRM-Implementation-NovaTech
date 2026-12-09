@@ -123,6 +123,27 @@ Configured Salesforce Organization-Wide Defaults (OWD) to strengthen record-leve
 | Opportunities | Private | Private |
 | Cases | Private | Private |
 
+### Sharing Rules & Public Groups
+
+**Account Sharing Rule**
+- Created `NovaTech - Sales Account Sharing`.
+- Rule Type: Based on Record Owner.
+- Records owned by: Sales Representative.
+- Shared with: CEO.
+- Account Access: Read Only.
+
+**Public Group**
+- Created `NovaTech Sales Team`.
+- Added Martin Lopez as a group member.
+- Configured the group for centralized access management.
+
+**Key Concepts Practiced:**
+- Sharing Rules
+- Public Groups
+- Record-Level Access
+- Role-Based Sharing
+- Access Management
+
 **Security Configuration:**
 - Updated Accounts internal access from Public Read/Write to Private.
 - Reviewed record-level access for Accounts, Contacts, Opportunities and Cases.
