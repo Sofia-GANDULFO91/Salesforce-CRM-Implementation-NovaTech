@@ -137,6 +137,21 @@ Configured Salesforce Organization-Wide Defaults (OWD) to strengthen record-leve
 - Added Martin Lopez as a group member.
 - Configured the group for centralized access management.
 
+- ### Field-Level Security (FLS)
+
+Configured field-level access for the custom Account field `Segmento_de_cliente`.
+
+**Standard User Profile:**
+- Field Visibility: Enabled.
+- Read Only: Disabled.
+- Users with the Standard User profile can view and edit the field, subject to record-level access.
+
+**Key Concepts Practiced:**
+- Field-Level Security (FLS)
+- Profile-Based Field Permissions
+- Field Visibility
+- Read and Edit Access
+
 **Key Concepts Practiced:**
 - Sharing Rules
 - Public Groups
