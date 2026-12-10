@@ -210,6 +210,73 @@ Created a custom Permission Set: `NovaTech Sales Access`.
 - CRM Data Relationships
 - Functional Testing and Documentation
 
+  ### Security Configuration Review & Validation
+
+A security review was performed to verify the configuration of user access and record-level security in the NovaTech Salesforce environment.
+
+**User Access Verification**
+
+Test user: `Martin Lopez`
+
+- Profile: `Standard User`.
+- Permission Sets assigned:
+  - `NovaTech Sales Access`
+  - `Salesforce Console User`
+- Public Group Membership: `NovaTech Sales Team`.
+- User status: Active.
+
+**Organization-Wide Defaults (OWD) Verification**
+
+| Object | Internal Access |
+|---|---|
+| Accounts | Private |
+| Opportunities | Private |
+| Cases | Private |
+| Contacts | Controlled by Parent |
+
+**Role Hierarchy Verification**
+
+- CEO
+  - Sales Representative
+
+Verified that the role hierarchy allows access to subordinate records when Grant Access Using Hierarchies is enabled.
+
+**Sharing Rules Verification**
+
+- Rule: `NovaTech - Sales Account Sharing`.
+- Based on: Record Owner.
+- Shared with: CEO.
+- Access Level: Read Only.
+
+**Field-Level Security Verification**
+
+Custom field: `Segmento de cliente`
+
+- Standard User: Visible enabled.
+- Read Only disabled.
+- Field visibility and editability verified in the Account record.
+
+**Validation Results**
+
+The following configurations were reviewed and verified through Salesforce Setup:
+
+- User profile and Permission Set assignments.
+- Object-level permissions.
+- Organization-Wide Defaults.
+- Role hierarchy.
+- Account sharing rules.
+- Field-Level Security.
+
+Note: An interactive login test using the Martin Lopez account was not completed. Validation was limited to the user's configuration and permission assignments in Setup.
+
+**Key Concepts Practiced:**
+- Salesforce Security Model.
+- User Access Management.
+- Object-Level Security.
+- Record-Level Security.
+- Field-Level Security.
+- Security Configuration Review.
+
 ## Planned Enhancements
 
 The project will continue expanding with:
